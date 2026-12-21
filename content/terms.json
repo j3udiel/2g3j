@@ -1,0 +1,266 @@
+{
+  "categories": [
+    {
+      "id": 15,
+      "name": "Ciencia",
+      "path": "/ciencia/"
+    },
+    {
+      "id": 9,
+      "name": "Cultura japonesa",
+      "path": "/cultura-japonesa/"
+    },
+    {
+      "id": 21,
+      "name": "Freak",
+      "path": "/cultura-japonesa/freak/"
+    },
+    {
+      "id": 10,
+      "name": "Fuegos artificiales",
+      "path": "/cultura-japonesa/fuegos-artificiales/"
+    },
+    {
+      "id": 29,
+      "name": "Gastronomía",
+      "path": "/cultura-japonesa/gastronomia/"
+    },
+    {
+      "id": 39,
+      "name": "Katanas",
+      "path": "/cultura-japonesa/katanas/"
+    },
+    {
+      "id": 33,
+      "name": "Manga y Anime",
+      "path": "/cultura-japonesa/manga-y-anime/"
+    },
+    {
+      "id": 19,
+      "name": "Matsuri",
+      "path": "/matsuri/"
+    },
+    {
+      "id": 20,
+      "name": "Matsuri",
+      "path": "/cultura-japonesa/matsuri-cultura-japonesa/"
+    },
+    {
+      "id": 40,
+      "name": "Osaka",
+      "path": "/viajes/osaka/"
+    },
+    {
+      "id": 22,
+      "name": "pokemon",
+      "path": "/pokemon/"
+    },
+    {
+      "id": 2,
+      "name": "Presentación",
+      "path": "/presentacion/"
+    },
+    {
+      "id": 48,
+      "name": "Tokyo",
+      "path": "/viajes/tokyo/"
+    },
+    {
+      "id": 1,
+      "name": "Uncategorized",
+      "path": "/uncategorized/"
+    },
+    {
+      "id": 3,
+      "name": "Viajes",
+      "path": "/viajes/"
+    },
+    {
+      "id": 4,
+      "name": "Vuelo",
+      "path": "/viajes/vuelo/"
+    }
+  ],
+  "tags": [
+    {
+      "id": 25,
+      "name": "2019",
+      "path": "/tag/2019/"
+    },
+    {
+      "id": 35,
+      "name": "anime",
+      "path": "/tag/anime/"
+    },
+    {
+      "id": 7,
+      "name": "business",
+      "path": "/tag/business/"
+    },
+    {
+      "id": 50,
+      "name": "cementerio",
+      "path": "/tag/cementerio/"
+    },
+    {
+      "id": 17,
+      "name": "ciencia",
+      "path": "/tag/ciencia/"
+    },
+    {
+      "id": 45,
+      "name": "Doraemon",
+      "path": "/tag/doraemon/"
+    },
+    {
+      "id": 38,
+      "name": "evangelion",
+      "path": "/tag/evangelion/"
+    },
+    {
+      "id": 36,
+      "name": "figuras",
+      "path": "/tag/figuras/"
+    },
+    {
+      "id": 11,
+      "name": "fuegos artificiales",
+      "path": "/tag/fuegos-artificiales/"
+    },
+    {
+      "id": 47,
+      "name": "Fujiko Fujio",
+      "path": "/tag/fujiko-fujio/"
+    },
+    {
+      "id": 26,
+      "name": "Hachioji",
+      "path": "/tag/hachioji/"
+    },
+    {
+      "id": 12,
+      "name": "Hanabi",
+      "path": "/tag/hanabi/"
+    },
+    {
+      "id": 18,
+      "name": "Japon",
+      "path": "/tag/japon/"
+    },
+    {
+      "id": 31,
+      "name": "Japón",
+      "path": "/tag/japon-2/"
+    },
+    {
+      "id": 34,
+      "name": "manga",
+      "path": "/tag/manga/"
+    },
+    {
+      "id": 27,
+      "name": "matsuri",
+      "path": "/tag/matsuri/"
+    },
+    {
+      "id": 46,
+      "name": "museum",
+      "path": "/tag/museum/"
+    },
+    {
+      "id": 37,
+      "name": "nakano",
+      "path": "/tag/nakano/"
+    },
+    {
+      "id": 52,
+      "name": "nezu",
+      "path": "/tag/nezu/"
+    },
+    {
+      "id": 41,
+      "name": "osaka",
+      "path": "/tag/osaka/"
+    },
+    {
+      "id": 24,
+      "name": "pikachu outbreak",
+      "path": "/tag/pikachu-outbreak/"
+    },
+    {
+      "id": 23,
+      "name": "pokemon",
+      "path": "/tag/pokemon/"
+    },
+    {
+      "id": 42,
+      "name": "Pokemon Cafe",
+      "path": "/tag/pokemon-cafe/"
+    },
+    {
+      "id": 16,
+      "name": "post-doc",
+      "path": "/tag/post-doc/"
+    },
+    {
+      "id": 8,
+      "name": "qatar",
+      "path": "/tag/qatar/"
+    },
+    {
+      "id": 44,
+      "name": "Reserva",
+      "path": "/tag/reserva/"
+    },
+    {
+      "id": 13,
+      "name": "Sumidagawa",
+      "path": "/tag/sumidagawa/"
+    },
+    {
+      "id": 30,
+      "name": "Sushi",
+      "path": "/tag/sushi/"
+    },
+    {
+      "id": 32,
+      "name": "Sushiro",
+      "path": "/tag/sushiro/"
+    },
+    {
+      "id": 43,
+      "name": "Tokio",
+      "path": "/tag/tokio/"
+    },
+    {
+      "id": 14,
+      "name": "Tokyo",
+      "path": "/tag/tokyo/"
+    },
+    {
+      "id": 28,
+      "name": "verano",
+      "path": "/tag/verano/"
+    },
+    {
+      "id": 5,
+      "name": "viaje",
+      "path": "/tag/viaje/"
+    },
+    {
+      "id": 6,
+      "name": "vuelo",
+      "path": "/tag/vuelo/"
+    },
+    {
+      "id": 49,
+      "name": "yanaka",
+      "path": "/tag/yanaka/"
+    },
+    {
+      "id": 51,
+      "name": "yanaka ginzan",
+      "path": "/tag/yanaka-ginzan/"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{% macro cards(posts) %}
+  <div class="card-grid">
+  {% for post in posts %}
+    <article class="card">
+      <a href="{{ local(post.path) }}">
+        {% if post.image %}<img src="{{ local(post.image) }}" alt="" loading="lazy" decoding="async">{% endif %}
+        <div class="card-copy">
+          <time datetime="{{ post.date[:10] }}">{{ post.date|date_es }}</time>
+          <h2>{{ post.title }}</h2>
+          {% if post.excerpt %}<p>{{ post.excerpt|truncate(155) }}</p>{% endif %}
+        </div>
+      </a>
+    </article>
+  {% endfor %}
+  </div>
+{% endmacro %}

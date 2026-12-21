@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}{% if title != '2 gaijin 3n Japón' %} · 2 gaijin 3n Japón{% endif %}</title>
+  <meta name="description" content="{{ description or 'Historia de un año en Japón, por Marina y Jeudiel.' }}">
+  {% if not production or not index %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  <link rel="canonical" href="{{ canonical }}">
+  <link rel="stylesheet" href="{{ local('/assets/style.css') }}">
+  <link rel="alternate" type="application/rss+xml" title="2 gaijin 3n Japón" href="{{ local('/feed/index.xml') }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:url" content="{{ canonical }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="top wrap">
+    <a class="brand" href="{{ local('/') }}"><span class="sun" aria-hidden="true"></span>2 gaijin 3n Japón</a>
+    <nav aria-label="Menú principal">
+      <a href="{{ local('/#entradas') }}">Entradas</a>
+      <a href="{{ local('/bienvenidos/') }}">Sobre nosotros</a>
+    </nav>
+  </header>
+  <main id="contenido">{% block content %}{% endblock %}</main>
+  <footer class="wrap footer">
+    <span>2 gaijin 3n Japón · Marina y Jeudiel</span>
+    <div><a href="https://www.instagram.com/2gaijin3njapon/">Instagram</a><a href="{{ local('/feed/index.xml') }}">RSS</a></div>
+  </footer>
+</body>
+</html>

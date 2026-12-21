@@ -1,0 +1,17 @@
+{
+  "id": 12,
+  "title": "Presentación!",
+  "path": "/archivo/entradas/presentacion/",
+  "date": "2019-08-12T14:01:59",
+  "author": {
+    "name": "Marina Vilaseca",
+    "path": "/author/marina/"
+  },
+  "categories": [
+    2
+  ],
+  "tags": [],
+  "excerpt": "Buenas a todos! Aquí nos presentamos! Somos Marina y Jeudiel, somos un matrimonio de Barcelona viviendo nuestro sueño de vivir en Japón una temporada, y en este blog os queremos…",
+  "comments": [],
+  "image": "/wp-content/uploads/2019/08/jeu-i-marina.jpg"
+}

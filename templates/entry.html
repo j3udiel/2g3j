@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+  <article class="wrap story">
+    <a class="back" href="{{ local('/#entradas') }}">← Volver al diario</a>
+    <header class="story-heading">
+      <p class="eyebrow"><a href="{{ local(entry.author.path) }}">{{ entry.author.name }}</a> · <time datetime="{{ entry.date[:10] }}">{{ entry.date|date_es }}</time></p>
+      <h1>{{ title }}</h1>
+      {% if entry.categories %}<ul class="terms" aria-label="Categorías">{% for id in entry.categories %}<li><a href="{{ local(categories[id].path) }}">{{ categories[id].name }}</a></li>{% endfor %}</ul>{% endif %}
+    </header>
+    {% if image %}<img class="story-cover" src="{{ local(image) }}" alt="" fetchpriority="high">{% endif %}
+    <div class="prose">{{ entry.body|rich }}</div>
+    {% if entry.tags %}<ul class="terms" aria-label="Etiquetas">{% for id in entry.tags %}<li><a href="{{ local(tags[id].path) }}">#{{ tags[id].name }}</a></li>{% endfor %}</ul>{% endif %}
+    {% if entry.comments %}
+    <section class="comments" aria-labelledby="comments-title" id="comments">
+      <h2 id="comments-title">Comentarios del blog original</h2>
+      {% for comment in entry.comments %}
+        <div class="comment" id="comment-{{ comment.id }}">
+          <p class="comment-author"><strong>{{ comment.author }}</strong> · <time datetime="{{ comment.date[:10] }}">{{ comment.date|date_es }}</time></p>
+          <div class="prose">{{ comment.body|rich }}</div>
+        </div>
+      {% endfor %}
+    </section>
+    {% endif %}
+  </article>
+{% endblock %}

@@ -1,0 +1,31 @@
+{
+  "id": 196,
+  "title": "Nakano Broadway",
+  "path": "/nakano-broadway/",
+  "date": "2019-09-23T13:08:25",
+  "author": {
+    "name": "Marina Vilaseca",
+    "path": "/author/marina/"
+  },
+  "categories": [
+    21,
+    33
+  ],
+  "tags": [
+    35,
+    36,
+    34,
+    37
+  ],
+  "excerpt": "Si eres un fanático del manga y del anime, probablemente también sientas curiosidad por todo el merchandising que se vende, de todas las series. Ya sea bolsos, gorras, toallas o…",
+  "comments": [
+    {
+      "id": 7,
+      "parent": 5,
+      "author": "Marina Vilaseca",
+      "date": "2019-10-16T08:58:21",
+      "body": "<p>De nada! ^^</p>"
+    }
+  ],
+  "image": "/wp-content/uploads/2019/09/IMG_20190921_151300-e1569240362284.jpg"
+}

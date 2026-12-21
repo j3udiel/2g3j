@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block head %}<meta http-equiv="refresh" content="0; url={{ local('/feed/index.xml') }}">{% endblock %}
+{% block content %}
+  <section class="wrap story">
+    <h1>RSS del diario</h1>
+    <a class="button" href="{{ local('/feed/index.xml') }}">Abrir el RSS</a>
+  </section>
+{% endblock %}

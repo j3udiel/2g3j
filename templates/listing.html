@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% from 'cards.html' import cards with context %}
+{% block content %}
+  <section class="wrap archive listing">
+    <a class="back" href="{{ local('/#entradas') }}">← Todas las entradas</a>
+    <h1>{{ title }}</h1>
+    {{ cards(posts) }}
+  </section>
+{% endblock %}
